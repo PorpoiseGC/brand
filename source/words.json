@@ -1,0 +1,35 @@
+{
+  "Fredoka 600": [
+    "Porpoise",
+    "PorpoiseGC",
+    "gcdev",
+    "Cubeaway",
+    "gamecube.",
+    "guide",
+    "Porpoise samples",
+    "Dolphin, for gcdev",
+    "Homebrew with a porpoise."
+  ],
+  "Geist 450": [
+    "Make your own GameCube",
+    "game, in Rust.",
+    "Games to play, read and change.",
+    "Build it, test it, see what a change did.",
+    "For GameCube programs in C.",
+    "Take a GameCube apart",
+    "without a screwdriver.",
+    "Your GameCube can still",
+    "learn new things.",
+    "A changed copy of the emulator, for testing.",
+    "This is not the official Dolphin.",
+    "Tools for making things",
+    "that run on a GameCube."
+  ],
+  "Geist Mono 500": [
+    "gamecube.guide/porpoise",
+    "gamecube.guide/gcdev",
+    "gamecube.guide/explore",
+    "gamecube.guide",
+    "github.com/PorpoiseGC"
+  ]
+}
