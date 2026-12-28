@@ -102,7 +102,7 @@ Claude, an AI model, drew these as code, directed by Luke Towers. No other pictu
 
 ## Licence
 
-- **The code in `source/`** is under the [MIT licence](LICENSE).
+- **The code in `source/`** is under the [MIT licence](source/LICENSE).
 - **The names, marks and pictures** are not. You may use them, unchanged, to write about these projects or to link to them. Please do not use them as the mark of something else, or in a way that looks as if we made or approved it. If you publish a changed copy of one of our programs, give it your own name and picture.
 - **The fonts** are under the SIL Open Font License 1.1. The licences are in `fonts/`.
 
