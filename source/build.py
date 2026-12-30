@@ -118,6 +118,20 @@ social('gcdev', SPICE, bench(), 'gcdev', 150, ['Build it, test it, see what a ch
 social('dolphin', '#d8d5e4', at(''.join(gcdev()[::2]), 830, 190, 1.25), 'Dolphin, for gcdev', 72, ['A changed copy of the emulator, for testing.', 'This is not the official Dolphin.'], INK, '#373443', 'gamecube.guide/gcdev')
 social('cubeaway', MINT, '<ellipse cx="990" cy="572" rx="215" ry="24" fill="#4fb5a0"/>' + picture_at('gamecube-apart.png', 695, 12, 580), 'Cubeaway', 124, ['Take a GameCube apart', 'without a screwdriver.'], INK, INK, 'gamecube.guide/explore')
 social('gamecube.guide', '#0f0d1c', picture_at('gamecube.png', 742, 70, 480), ('gamecube.', 'guide'), 80, ['Your GameCube can still', 'learn new things.'], '#fff', '#d2cfdd', 'gamecube.guide')
+
+
+def library(back, page, rows):
+    """The rendered GameCube looks out from behind a page of code. Each row is where its bars start, how long they are, and their colour."""
+    s = picture_at('gamecube.png', 800, 34, 400) + f'<rect x="700" y="300" width="500" height="420" rx="26" fill="{back}"/><rect x="716" y="284" width="500" height="420" rx="26" fill="{page}"/>'
+    for i, bars in enumerate(rows):
+        for x, w, colour in bars: s += f'<rect x="{x}" y="{332 + i * 46}" width="{w}" height="18" rx="9" fill="{colour}"/>'
+    return s
+
+
+CODE = [[(760, 90, INDIGO), (864, 190, LILAC)], [(760, 24, LILAC)], [(800, 150, INDIGO), (964, 120, LILAC)], [(800, 220, LILAC)], [(840, 110, INDIGO), (964, 170, LILAC)], [(800, 130, LILAC)], [(760, 24, LILAC)]]
+NEW = [[(760, 90, LILAC), (864, 190, INDIGO)], [(760, 24, INDIGO)], [(800, 150, MINT), (964, 120, MINT)], [(800, 220, MINT)], [(840, 110, LILAC), (964, 170, INDIGO)], [(800, 130, MINT)], [(760, 24, INDIGO)]]
+social('docs-libogc', '#e4dfff', library(LILAC, '#fff', CODE), 'libogc', 150, ['Write GameCube programs in C.', 'Guides, examples and every function.', 'These are not the official docs.'], INK, '#373443', 'gamecube.guide/libogc')
+social('docs-libogc2', NIGHT, library(INDIGO, '#0f0d1c', NEW), 'libogc2', 150, ['What is different from libogc,', 'and every function.', 'These are not the official docs.'], '#fff', '#cfc8ff', 'gamecube.guide/libogc2')
 social('org', NIGHT, family(700, 246, .92, INDIGO, LILAC, 1280, 640, 446), 'PorpoiseGC', 104, ['Tools for making things', 'that run on a GameCube.'], '#fff', '#cfc8ff', 'github.com/PorpoiseGC')
 
 # ---- On the console: 96x32 for the opening.bnr of a disc or a loader, 32x32 for the memory card, 640x160 for Dolphin Depot ----

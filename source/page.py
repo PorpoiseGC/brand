@@ -14,7 +14,7 @@ def project(name, title, text):
 
 
 colours = [('Indigo', '#5243bd', 'Porpoise, and buttons on the site'), ('Deep', '#32278a', 'Water'), ('Night', '#1d1650', 'Dark ground'), ('Lilac', '#b3a9ff', 'The porpoise'), ('Mist', '#f3f1ff', 'Its belly'), ('Ink', '#17122f', 'Eyes and words'), ('Coral', '#ff9a86', 'Cheeks only'), ('Spice', '#f59342', 'gcdev'), ('Ember', '#b9521a', 'The bench'), ('Cream', '#fff4e4', 'The screen'), ('Mint', '#6fd3bd', 'Cubeaway'), ('Midnight', '#0f0d1c', 'App icons, the site')]
-social = [('framework', 'framework'), ('porpoise-samples', 'porpoise-samples'), ('gcdev', 'gcdev'), ('cubeaway', 'cubeaway'), ('gamecube.guide', 'gamecube.guide'), ('dolphin', 'dolphin'), ('org', '.github')]
+social = [('framework', 'framework'), ('porpoise-samples', 'porpoise-samples'), ('gcdev', 'gcdev'), ('cubeaway', 'cubeaway'), ('gamecube.guide', 'gamecube.guide'), ('docs-libogc', 'docs-libogc'), ('docs-libogc2', 'docs-libogc2'), ('dolphin', 'dolphin'), ('org', '.github')]
 html = f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Porpoise: the brand set</title><link rel="icon" href="porpoise/favicon-32.png">
 <style>
 @font-face{{font-family:Fredoka;src:url(fonts/fredoka.woff2);font-weight:300 700}}@font-face{{font-family:Geist;src:url(fonts/geist.woff2);font-weight:100 900}}@font-face{{font-family:"Geist Mono";src:url(fonts/geist-mono.woff2);font-weight:100 900}}

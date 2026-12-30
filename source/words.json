@@ -8,7 +8,9 @@
     "guide",
     "Porpoise samples",
     "Dolphin, for gcdev",
-    "Homebrew with a porpoise."
+    "Homebrew with a porpoise.",
+    "libogc",
+    "libogc2"
   ],
   "Geist 450": [
     "Make your own GameCube",
@@ -23,13 +25,20 @@
     "A changed copy of the emulator, for testing.",
     "This is not the official Dolphin.",
     "Tools for making things",
-    "that run on a GameCube."
+    "that run on a GameCube.",
+    "Write GameCube programs in C.",
+    "Guides, examples and every function.",
+    "What is different from libogc,",
+    "and every function.",
+    "These are not the official docs."
   ],
   "Geist Mono 500": [
     "gamecube.guide/porpoise",
     "gamecube.guide/gcdev",
     "gamecube.guide/explore",
     "gamecube.guide",
-    "github.com/PorpoiseGC"
+    "github.com/PorpoiseGC",
+    "gamecube.guide/libogc",
+    "gamecube.guide/libogc2"
   ]
 }
